@@ -1,4 +1,0 @@
-autogen-agentchat
-autogen-ext[openai]
-chromadb
-sentence-transformers
