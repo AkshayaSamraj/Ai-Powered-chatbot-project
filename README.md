@@ -47,3 +47,17 @@ pip install --upgrade openai gradio
 ## Notebook
 
 Open [akshaya_jewels_ai_chatbot.ipynb](akshaya_jewels_ai_chatbot.ipynb) to view and run the project.
+
+## Additional GenAI Projects
+
+### 1. Simple Ecommerce Assistant
+A multi-agent customer-support assistant that retrieves sample company policies with ChromaDB and drafts refund-case responses.
+- [Project README](Simple-Ecommerce-Assistant/README.md)
+- [Jupyter Notebook](Simple-Ecommerce-Assistant/simple_ecommerce_assistant.ipynb)
+
+### 2. Simple Ecommerce Assistant with RAG
+A retrieval-augmented support workflow using Sentence Transformers, ChromaDB, OpenAI GPT-4.1, and AutoGen agents.
+- [Project README](Simple-Ecommerce-with-RAG/README.md)
+- [Jupyter Notebook](Simple-Ecommerce-with-RAG/simple_ecommerce_with_rag.ipynb)
+
+Both projects use sample policy data and demonstrate recommendations only; they do not process real refunds.
