@@ -14,9 +14,9 @@ An AI-powered jewellery shopping assistant that helps customers identify product
 | **JSON** (`json`, Python standard library) | Parses the model's product-identification response and formats product information. |
 | **getpass** (Python standard library) | Prompts for the OpenAI API key without displaying it in the notebook. |
 
-### OpenAI model
-- `gpt-4.1-mini` – used to identify catalogue products and generate customer-facing responses.
-- `omni-moderation-latest` – used for input moderation.
+### OpenAI models
+- `gpt-4.1-mini` – identifies catalogue products and generates customer-facing responses.
+- `omni-moderation-latest` – checks customer messages before processing.
 
 ## Installation
 
@@ -48,16 +48,14 @@ pip install --upgrade openai gradio
 
 Open [akshaya_jewels_ai_chatbot.ipynb](akshaya_jewels_ai_chatbot.ipynb) to view and run the project.
 
-## Additional GenAI Projects
+## Additional GenAI Project
 
-### 1. Simple Ecommerce Assistant
-A multi-agent customer-support assistant that retrieves sample company policies with ChromaDB and drafts refund-case responses.
-- [Project README](Simple-Ecommerce-Assistant/README.md)
-- [Jupyter Notebook](Simple-Ecommerce-Assistant/simple_ecommerce_assistant.ipynb)
+### Simple Ecommerce Assistant with RAG
 
-### 2. Simple Ecommerce Assistant with RAG
-A retrieval-augmented support workflow using Sentence Transformers, ChromaDB, OpenAI GPT-4.1, and AutoGen agents.
+A retrieval-augmented customer-support workflow that searches sample company refund policies using Sentence Transformers and ChromaDB, then uses two AutoGen agents powered by OpenAI GPT-4.1 to research a complaint and draft a support response.
+
 - [Project README](Simple-Ecommerce-with-RAG/README.md)
 - [Jupyter Notebook](Simple-Ecommerce-with-RAG/simple_ecommerce_with_rag.ipynb)
+- [Requirements](Simple-Ecommerce-with-RAG/requirements.txt)
 
-Both projects use sample policy data and demonstrate recommendations only; they do not process real refunds.
+The project uses sample policy data. It recommends a response and does not approve or process real refunds.
